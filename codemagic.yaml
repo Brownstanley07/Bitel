@@ -1,6 +1,8 @@
 workflows:
   bitel-ios-release:
     name: Bitel iOS release
+    integrations:
+      app_store_connect: Bitel App Store Connect
     environment:
       flutter: stable
       xcode: latest
