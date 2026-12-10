@@ -17,6 +17,8 @@ workflows:
         script: flutter pub get
       - name: Install CocoaPods dependencies
         script: pod install --project-directory=ios
+      - name: Apply iOS signing profiles
+        script: xcode-project use-profiles
       - name: Build IPA
         script: flutter build ipa --release
     artifacts:
