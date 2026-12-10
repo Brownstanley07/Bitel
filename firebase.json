@@ -7,7 +7,7 @@
     "rules": "firestore.rules"
   },
   "hosting": {
-    "public": "build/web",
+    "public": "../bitel-web",
     "ignore": [
       "firebase.json",
       "**/.*",
@@ -24,13 +24,7 @@
         ]
       }
     ],
-    "cleanUrls": true,
-    "rewrites": [
-      {
-        "source": "**",
-        "destination": "/index.html"
-      }
-    ]
+    "cleanUrls": true
   },
   "flutter": {
     "platforms": {
