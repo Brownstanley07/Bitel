@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" class="h-10 w-auto">
+  <g fill="none" stroke="#F58220" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 15l10 10-10 10"/>
+    <path d="M26 15l10 10-10 10"/>
+    <path d="M40 15l10 10-10 10"/>
+  </g>
+  <text x="62" y="32" font-family="'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="24" fill="#00205B" letter-spacing="-0.5">access</text>
+</svg>

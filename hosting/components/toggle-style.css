@@ -1,0 +1,34 @@
+/* Dedicated Visible Theme Toggle Pill */
+#bitel-theme-toggle-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  background-color: #0052FF !important;
+  color: #FFFFFF !important;
+  border: 2px solid #002D8F !important;
+  border-radius: 9999px !important;
+  padding: 6px 14px !important;
+  font-weight: 700 !important;
+  font-size: 13px !important;
+  cursor: pointer !important;
+  box-shadow: 0 4px 12px rgba(0, 82, 255, 0.35) !important;
+  transition: all 0.2s ease-in-out !important;
+  z-index: 50 !important;
+}
+
+#bitel-theme-toggle-btn:hover {
+  background-color: #003ECC !important;
+  transform: scale(1.05) !important;
+}
+
+html.dark #bitel-theme-toggle-btn {
+  background-color: #FFD200 !important;
+  color: #002D8F !important;
+  border: 2px solid #0052FF !important;
+  box-shadow: 0 4px 12px rgba(255, 210, 0, 0.4) !important;
+}
+
+html.dark #bitel-theme-toggle-btn:hover {
+  background-color: #F2C400 !important;
+}

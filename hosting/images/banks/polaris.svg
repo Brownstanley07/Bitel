@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" class="h-10 w-auto">
+  <circle cx="24" cy="25" r="11" fill="#FDB913"/>
+  <path d="M24 8v5M24 37v5M7 25h5M36 25h5" stroke="#FDB913" stroke-width="3" stroke-linecap="round"/>
+  <text x="46" y="32" font-family="'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="20" fill="#6A2A82">Polaris</text>
+</svg>

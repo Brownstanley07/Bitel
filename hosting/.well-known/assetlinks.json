@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.bitel.mobile",
+      "sha256_cert_fingerprints": [
+        "85:79:15:E2:3D:60:02:FB:6A:5C:AE:9F:07:A8:72:F1:9A:78:81:09:23:B2:22:9D:28:3F:DD:2B:5C:3F:F9:DD"
+      ]
+    }
+  }
+]

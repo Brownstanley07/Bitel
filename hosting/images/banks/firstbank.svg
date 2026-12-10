@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 50" class="h-10 w-auto">
+  <circle cx="24" cy="25" r="18" fill="#F4B223"/>
+  <path d="M18 19c4-1 9 0 10 5 1 4-1 8-5 9-1 1-2 4-2 6h-4c0-4 1-6 4-8 2-2 3-4 2-6-1-2-4-2-5-1v-5z" fill="#003B64"/>
+  <text x="50" y="32" font-family="'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="21" fill="#003B64">FirstBank</text>
+</svg>

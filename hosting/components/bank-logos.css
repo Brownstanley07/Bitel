@@ -1,0 +1,77 @@
+section[aria-label="Supported Banking & Settlement Partners"] {
+  --marquee-gap: 1rem !important;
+}
+
+section[aria-label="Supported Banking & Settlement Partners"] ul {
+  gap: 1rem;
+  padding-right: 1rem;
+}
+
+.bank-card {
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  width: 154px;
+  min-height: 172px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 14px;
+  padding: 18px 12px 16px;
+  border: 1px solid #e5eaf2;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(15, 35, 75, .07);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.bank-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(15, 35, 75, .14);
+}
+
+.bank-card__circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 84px;
+  height: 84px;
+  flex: 0 0 84px;
+  overflow: hidden;
+  border: 1px solid #e9edf5;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(15, 35, 75, .08);
+}
+
+.bank-card__image {
+  display: block;
+  width: 68px;
+  height: 68px;
+  object-fit: contain;
+}
+
+.bank-card__fallback {
+  color: #002d8f;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.bank-card__name {
+  color: #14213d;
+  font-size: 14px;
+  font-weight: 750;
+  line-height: 1.25;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .bank-card { width: 138px; min-height: 160px; padding: 16px 10px; gap: 12px; }
+  .bank-card__circle { width: 76px; height: 76px; flex-basis: 76px; }
+  .bank-card__image { width: 60px; height: 60px; }
+  .bank-card__name { font-size: 13px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bank-card { transition: none; }
+}

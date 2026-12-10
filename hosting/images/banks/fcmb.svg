@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 50" class="h-10 w-auto">
+  <rect x="10" y="14" width="28" height="6" rx="2" fill="#FFBF00"/>
+  <rect x="10" y="23" width="20" height="6" rx="2" fill="#5C2D91"/>
+  <rect x="10" y="32" width="28" height="6" rx="2" fill="#FFBF00"/>
+  <text x="46" y="32" font-family="'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="22" fill="#5C2D91">FCMB</text>
+</svg>

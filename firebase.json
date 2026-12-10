@@ -7,7 +7,7 @@
     "rules": "firestore.rules"
   },
   "hosting": {
-    "public": "../bitel-web",
+    "public": "hosting",
     "ignore": [
       "firebase.json",
       "**/.*",

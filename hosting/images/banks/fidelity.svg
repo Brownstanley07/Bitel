@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" class="h-10 w-auto">
+  <path d="M10 14h26L23 38 10 14z" fill="#00A859"/>
+  <path d="M23 14h13L23 38v-24z" fill="#1F2A53"/>
+  <text x="44" y="32" font-family="'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="21" fill="#1F2A53">Fidelity</text>
+</svg>

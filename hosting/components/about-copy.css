@@ -1,0 +1,22 @@
+#about-bitel-story { color:#020b1e; }
+.about-story__lead { max-width:44rem; margin:0 auto 1.5rem; text-align:center; }
+.about-story__lead > span { color:#0052ff; font-size:.72rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+.about-story__lead h2 { margin:.5rem 0; color:#020b1e; font-size:clamp(1.8rem,4vw,2.8rem); font-weight:850; letter-spacing:-.04em; }
+.about-story__lead p { margin:0; color:#64748b; font-size:.95rem; line-height:1.6; }
+.about-story__grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; }
+.about-story__grid article { display:flex; flex-direction:column; gap:.45rem; min-height:8rem; padding:1.25rem; border:1px solid #dce6f4; border-radius:1.15rem; background:#fff; box-shadow:0 8px 22px rgba(15,35,75,.06); }
+.about-benefit-icon { display:grid; place-items:center; width:3rem; height:3rem; margin-bottom:.25rem; border-radius:1rem; background:linear-gradient(145deg,#0052ff,#002d8f); color:#ffd200; font-style:normal; font-size:1.35rem; font-weight:900; box-shadow:0 7px 14px rgba(0,45,143,.22); }
+.about-benefit-airtime { background:linear-gradient(145deg,#ffd200,#f59e0b); color:#002d8f; }
+.about-benefit-data { background:linear-gradient(145deg,#16a34a,#007a3d); color:#fff; }
+.about-story__grid b { color:#002d8f; font-size:1rem; }
+.about-story__grid span { color:#475569; font-size:.82rem; line-height:1.5; }
+@media (max-width:700px) { .about-story__grid { grid-template-columns:1fr; } }
+.about-networks__heading { max-width:44rem; margin:0 auto 1.5rem; text-align:center; }
+.about-networks__heading span { color:#0052ff; font-size:.72rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+.about-networks__heading h2 { margin:.5rem 0 0; color:#020b1e; font-size:clamp(1.5rem,3vw,2.2rem); font-weight:850; letter-spacing:-.03em; }
+.about-networks__grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1rem; }
+.about-networks__grid article { display:flex; flex-direction:column; align-items:center; gap:.75rem; padding:1rem; border:1px solid #dce6f4; border-radius:1.15rem; background:#fff; box-shadow:0 8px 22px rgba(15,35,75,.06); }
+.about-network-icon { display:block; width:7rem; height:7rem; border-radius:50%; background-image:url('/images/networks/network-icons-3d.png'); background-size:200% 200%; background-repeat:no-repeat; }
+.about-network-0 { background-position:0 0; } .about-network-1 { background-position:100% 0; } .about-network-2 { background-position:0 100%; } .about-network-3 { background-position:100% 100%; }
+.about-networks__grid b { color:#002d8f; font-size:1rem; }
+@media (max-width:700px) { .about-networks__grid { grid-template-columns:repeat(2,1fr); } .about-network-icon { width:6rem; height:6rem; } }

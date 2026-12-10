@@ -1,0 +1,20 @@
+.live-data-mark { display:flex; align-items:center; justify-content:center; width:64px; height:64px; margin:0 auto -1.5rem; border-radius:50%; background:linear-gradient(145deg,#ffd200,#ffb300); color:#0052ff; font-size:2rem; line-height:1; box-shadow:0 10px 24px rgba(0,82,255,.22); }
+.network-card-logo { display:block; width:48px; height:48px; border-radius:14px; background-image:url('/images/networks/network-icons-3d.png'); background-size:200% 200%; background-repeat:no-repeat; flex:none; }
+.network-card-logo.network-mark-0 { background-position:0 0; }
+.network-card-logo.network-mark-1 { background-position:100% 0; }
+.network-card-logo.network-mark-2 { background-position:0 100%; }
+.network-card-logo.network-mark-3 { background-position:100% 100%; }
+.live-tariff-tab { min-width: 100px; border-radius: 999px; padding: .65rem 1.4rem; color: #475569; font-size: .8rem; font-weight: 800; transition: .2s ease; }
+.live-tariff-heading-compact { max-width: 42rem !important; font-size: clamp(1.25rem, 3vw, 2rem) !important; line-height: 1.15 !important; letter-spacing: -.025em !important; }
+.live-tariff-copy-compact { max-width: 42rem !important; margin-top: .65rem !important; font-size: .82rem !important; line-height: 1.5 !important; }
+.live-tariff-tab.is-active { background: #0052ff; color: #fff; box-shadow: 0 4px 12px rgba(0,82,255,.22); }
+#live-airtime-rates article { display:flex; flex-direction:column; gap:.45rem; border:1px solid #dce6f4; border-radius:1.25rem; background:#fff; padding:1.35rem; box-shadow:0 8px 22px rgba(15,35,75,.07); }
+#live-airtime-rates b { color:#002d8f; font-size:1.05rem; }
+#live-airtime-rates strong { color:#15803d; font-size:1.7rem; }
+#live-airtime-rates span { color:#475569; font-size:.78rem; font-weight:650; padding-top:.35rem; border-top:1px solid #eef2f7; }
+.network-mark { width:4rem !important; height:4rem !important; border-radius:1.25rem !important; background:linear-gradient(145deg,#fff 0%,#eef4ff 100%) !important; box-shadow:inset 0 1px 0 #fff,0 8px 18px rgba(0,45,143,.14) !important; }
+.network-icon-crop { display:block; width:100%; height:100%; background-image:url('/images/networks/network-icons-3d.png'); background-size:200% 200%; background-repeat:no-repeat; }
+.network-mark-0 .network-icon-crop { background-position:0 0; }
+.network-mark-1 .network-icon-crop { background-position:100% 0; }
+.network-mark-2 .network-icon-crop { background-position:0 100%; }
+.network-mark-3 .network-icon-crop { background-position:100% 100%; }

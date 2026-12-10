@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" class="h-10 w-auto">
+  <circle cx="22" cy="25" r="13" fill="#7AB800"/>
+  <circle cx="28" cy="25" r="11" fill="#005A70"/>
+  <text x="46" y="32" font-family="'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="22" fill="#005A70">Ecobank</text>
+</svg>

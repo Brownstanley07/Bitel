@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" class="h-10 w-auto">
+  <circle cx="22" cy="25" r="14" fill="#0047FF"/>
+  <text x="22" y="30" font-family="'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="14" fill="#FFFFFF" text-anchor="middle">Fm</text>
+  <text x="44" y="32" font-family="'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="20" fill="#0047FF">FairMoney</text>
+</svg>

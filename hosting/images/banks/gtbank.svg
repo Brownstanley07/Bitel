@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" class="h-10 w-auto">
+  <rect x="5" y="8" width="34" height="34" rx="4" fill="#E44613"/>
+  <rect x="11" y="14" width="9" height="9" fill="#FFFFFF"/>
+  <text x="18" y="36" font-family="'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="14" fill="#FFFFFF">T</text>
+  <text x="48" y="32" font-family="'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="22" fill="#E44613" letter-spacing="-0.5">GTBank</text>
+</svg>
