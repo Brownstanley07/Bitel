@@ -25,6 +25,12 @@ if (flutterVersionName == null) {
     flutterVersionName = '1.0'
 }
 
+def keystoreProperties = new Properties()
+def keystorePropertiesFile = rootProject.file('key.properties')
+if (keystorePropertiesFile.exists()) {
+    keystoreProperties.load(new FileInputStream(keystorePropertiesFile))
+}
+
 android {
     namespace = "com.bitel.mobile"
     compileSdkVersion flutter.compileSdkVersion
@@ -50,8 +56,11 @@ android {
 
     buildTypes {
         release {
-      
-            signingConfig = signingConfigs.debug
+            signingConfig = signingConfigs.create('release')
+            signingConfig.keyAlias = keystoreProperties['keyAlias']
+            signingConfig.keyPassword = keystoreProperties['keyPassword']
+            signingConfig.storeFile = keystoreProperties['storeFile'] ? file(keystoreProperties['storeFile']) : null
+            signingConfig.storePassword = keystoreProperties['storePassword']
         }
     }
     aaptOptions {
