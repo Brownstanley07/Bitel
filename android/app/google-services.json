@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "7783958466",
+    "project_id": "bitel-a0a49",
+    "storage_bucket": "bitel-a0a49.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:7783958466:android:054bd3e612955c1416f85b",
+        "android_client_info": {
+          "package_name": "com.bitel.mobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "7783958466-4bbndsfc2j0shkbjuc4h8004mfisgief.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bitel.mobile",
+            "certificate_hash": "1be3b69dc45c8bff7a60bfef3c90fe03120f8848"
+          }
+        },
+        {
+          "client_id": "7783958466-j24m4br1dla90ilgi93i6o7m5uoh288p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgD1FhkKv8MYv2fcMTG_pRrxWST8bKFU4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "7783958466-j24m4br1dla90ilgi93i6o7m5uoh288p.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "7783958466-klimvfkh54so6f76ap2vr5v27dq0ffji.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.bitel.mobile"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
