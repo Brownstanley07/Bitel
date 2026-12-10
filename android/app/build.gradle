@@ -57,6 +57,9 @@ android {
     buildTypes {
         release {
             signingConfig = signingConfigs.create('release')
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
             signingConfig.keyAlias = keystoreProperties['keyAlias']
             signingConfig.keyPassword = keystoreProperties['keyPassword']
             signingConfig.storeFile = keystoreProperties['storeFile'] ? file(keystoreProperties['storeFile']) : null
