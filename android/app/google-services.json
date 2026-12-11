@@ -22,6 +22,14 @@
           }
         },
         {
+          "client_id": "7783958466-q5613njno8kjr7563g2207r1f8lf2s4k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bitel.mobile",
+            "certificate_hash": "cbb6a71634a2e547ea360a0696f32d58281d39d5"
+          }
+        },
+        {
           "client_id": "7783958466-j24m4br1dla90ilgi93i6o7m5uoh288p.apps.googleusercontent.com",
           "client_type": 3
         }
