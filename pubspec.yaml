@@ -3,7 +3,7 @@ description: ibanking
 
 publish_to: "none"
 
-version: 1.0.1+2
+version: 1.0.6+7
 
 environment:
   sdk: ">=3.5.4 <4.0.0"
@@ -38,6 +38,7 @@ dependencies:
   path_provider: ^2.1.4
   open_file: ^3.5.8
   dio: ^5.7.0
+  http: ^1.6.0
   local_auth: 2.3.0
   smooth_page_indicator: ^1.2.1
   dynamic_languages:
@@ -53,6 +54,7 @@ dependencies:
   firebase_auth: ^7.1.0
   google_sign_in: ^7.2.0
   app_links: ^7.2.2
+  url_launcher: ^6.3.1
   cloud_firestore: ^7.2.0
   firebase_messaging: ^17.1.0
   flutter_local_notifications: ^21.0.0
@@ -68,6 +70,7 @@ dependency_overrides:
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  flutter_lints: ^6.0.0
   dart_code_metrics: any
   change_app_package_name: ^1.4.0
   flutter_launcher_icons: ^0.14.1
@@ -89,6 +92,7 @@ flutter_launcher_icons:
 flutter:
   uses-material-design: true
   assets:
+    - .env
     - assets/icons/
     - assets/icons/networks/
     - assets/logo/
